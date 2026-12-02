@@ -42,7 +42,7 @@ Forma runs on Apple silicon Macs. It was built and tested on macOS 15.
 
 ## Install on Windows
 
-For GPU segmentation, Windows needs an NVIDIA card of the GTX 16 or RTX 20 series or newer, with driver 580 or later. The NVIDIA Control Panel shows the driver version under System Information. Without such a card, Forma segments on the processor, which has not been tested. A Windows user name longer than about 26 characters stops the engine's installation, and Forma states the reason.
+For GPU segmentation, Windows needs an NVIDIA card of the RTX 20 series or newer, with driver 580 or later. The NVIDIA Control Panel shows the driver version under System Information. Without such a card, Forma segments on the processor, which has not been tested. A Windows user name longer than about 26 characters stops the engine's installation, and Forma states the reason.
 
 1. Download `Forma-windows.zip`. If the browser asks whether to keep the file, keep it.
 2. Forma refuses to start from a folder that mixes two versions, so extract into a new folder, never over the folder of an earlier version: right-click the zip, choose **Extract All…**, pick the new folder, then **Extract**.
@@ -51,7 +51,7 @@ For GPU segmentation, Windows needs an NVIDIA card of the GTX 16 or RTX 20 serie
 
 ## Install on Linux
 
-Forma runs on x86-64 Linux PCs. For GPU segmentation it needs an NVIDIA card of the GTX 16 or RTX 20 series or newer, with driver 580 or later; without one, Forma segments on the processor. It was built and tested on Ubuntu 26.04.
+Forma runs on x86-64 Linux PCs. For GPU segmentation it needs an NVIDIA card of the RTX 20 series or newer, with driver 580 or later; without one, Forma segments on the processor. It was built and tested on Ubuntu 26.04.
 
 1. Download `Forma-linux.tar.gz`.
 2. Extract it into a new folder, never over the folder of an earlier version: in a terminal, `cd ~/Downloads && tar -xzf Forma-linux.tar.gz`. This makes a `Forma` folder; move it to where you want the app to live.
